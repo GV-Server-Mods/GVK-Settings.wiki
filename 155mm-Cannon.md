@@ -25,6 +25,7 @@
 * Deviation: 0.6 degrees
 * Rate of Fire: 80 rpm
 * Tech: 4x Large Caliber, 1x Data Core
+* PCU: 3000
 
 ## Overwatch Turret
 * Type: Turret
@@ -33,6 +34,7 @@
 * Deviation: 0.2 degrees
 * Rate of Fire: 50 rpm
 * Tech: 3x Large Caliber
+* PCU: 2000
 
 ## Small Vehicle Gun Turret
 * Type: Turret
@@ -42,6 +44,7 @@
 * Deviation: 0.4 degrees
 * Rate of Fire: 40 rpm
 * Tech: 2x Large Caliber
+* PCU: 2000
 
 ## Small Field Gun
 * Type: Fixed
@@ -50,3 +53,4 @@
 * Deviation: 0.2 degrees
 * Rate of Fire: 50 rpm
 * Tech: 2x Large Caliber
+* PCU: 2000
