@@ -23,6 +23,7 @@
 * Deviation: 0.4 degrees
 * Rate of Fire (Peak/Sustained): 1200rpm/500rpm
 * Tech: 2x Small Caliber
+* PCU: 1000
 
 ## Small Gatling Turret
 * Type: Turret
@@ -30,8 +31,9 @@
 * Aiming: Automatic 700m
 * Target Types: Projectile, Personnel, Grids
 * Deviation: 0.7 degrees
-* Tech: 1x Small Caliber
 * Rate of Fire (Peak/Sustained): 800rpm/375rpm
+* Tech: 1x Small Caliber
+* PCU: 1000
 * SPECIAL NOTE:
   *   Damage: 125 instead of 150
   *   Speed: 900m/s instead of 1000m/s
@@ -42,8 +44,9 @@
 * Grid Size: Small
 * Aiming: None
 * Deviation: 0.6 degrees
-* Tech: None
 * Rate of Fire (Peak/Sustained): 1200rpm/500rpm
+* Tech: None
+* PCU: 1000
 
 ## Small Gatling Gun Gimbled
 * Type: Fixed
@@ -51,5 +54,6 @@
 * Aiming: Gimbled 15 degrees, 1200m
 * Target Types: Projectile, Personnel, Grids
 * Deviation: 0.4 degrees
-* Tech: 1x Small Caliber
 * Rate of Fire (Peak/Sustained): 1200rpm/500rpm
+* Tech: 1x Small Caliber
+* PCU: 1000
