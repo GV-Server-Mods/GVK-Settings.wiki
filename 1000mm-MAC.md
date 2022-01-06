@@ -19,6 +19,6 @@
 * Grid Size: Large
 * Aiming: None
 * Deviation: 0.1 degrees
-* Rate of Fire (Peak/Sustained): 1rpm
+* Rate of Fire: 1rpm
 * Tech: 5 Large Caliber
 * PCU: 6000
